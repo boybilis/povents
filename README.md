@@ -15,6 +15,8 @@
 
 For the background multi-volume album system, import `migrate-v10.sql` once through phpMyAdmin before deploying the matching PHP and JavaScript files.
 
+For admin-issued event-plan vouchers, run `migrate-v11.sql` once against the production database before opening the updated admin settings or subscription page.
+
 ## Payments and retention
 
 The checkout uses PayMongo-hosted QRPh payment pages. Each confirmed payment adds one event pass, and creating an event consumes that pass. Activation happens only through a signed `checkout_session.payment.paid` webhook. Start with `sk_test_...`, then replace it with a live secret key when your PayMongo account and QRPh payment method are approved.
